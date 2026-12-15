@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 
 storage.init_db()
 
-app = FastAPI(title="Prozesswerk")
+app = FastAPI(title="Gutress")
 
 app.add_middleware(
     CORSMiddleware,

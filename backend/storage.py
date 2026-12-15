@@ -1,6 +1,6 @@
 # Copyright (c) 2026 Guido Esser
 # Licensed under the MIT License — see LICENSE file for details.
-"""Diagramm-Speicher (SQLite) für Prozesswerk — Mehr-Diagramm-Projekt.
+"""Diagramm-Speicher (SQLite) für Gutress — Mehr-Diagramm-Projekt.
 
 Verwaltet gespeicherte Diagramme (BPMN-XML + Prozess-Definition) und vergibt
 bei jedem Speichern eine EINDEUTIGE Prozess-ID, damit Call Activities

@@ -47,9 +47,9 @@ jobs:
         run: |
           if [[ "${{ github.ref }}" == refs/tags/v* ]]; then
             VERSION="${GITHUB_REF#refs/tags/v}"
-            echo "tags=ghcr.io/guidoesser/prozesswerk:${VERSION},ghcr.io/guidoesser/prozesswerk:latest" >> $GITHUB_OUTPUT
+            echo "tags=ghcr.io/guidoesser/gutress:${VERSION},ghcr.io/guidoesser/gutress:latest" >> $GITHUB_OUTPUT
           else
-            echo "tags=ghcr.io/guidoesser/prozesswerk:latest" >> $GITHUB_OUTPUT
+            echo "tags=ghcr.io/guidoesser/gutress:latest" >> $GITHUB_OUTPUT
           fi
 
       - name: Log in to GitHub Container Registry

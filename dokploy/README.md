@@ -1,14 +1,14 @@
 # Dokploy Deployment
 
-Zwei Wege, Prozesswerk in Dokploy laufen zu lassen. Für den schnellen Start nimm **Weg 1** (Dokploy baut das Image selbst — kein vorab gebautes Image nötig).
+Zwei Wege, Gutress in Dokploy laufen zu lassen. Für den schnellen Start nimm **Weg 1** (Dokploy baut das Image selbst — kein vorab gebautes Image nötig).
 
 ## Weg 1: Git-Provider (empfohlen, baut selbst)
 
-1. Dokploy → **Create Project** (z. B. „Prozesswerk")
+1. Dokploy → **Create Project** (z. B. „Gutress")
 2. Projekt öffnen → **Create Service** → **Compose**
 3. Compose Type: **Docker Compose**
 4. Provider: **GitHub** (GitHub-App einmalig verbinden)
-5. Repository: `guidoesser/prozesswerk`, Branch: `main`
+5. Repository: `guidoesser/gutress`, Branch: `main`
 6. **Compose Path:** `./docker-compose.dokploy.yml`
 7. Speichern, dann unter **Environment** die Variablen setzen (siehe unten)
 8. Optional Domain: Tab **Domains** → Domain anlegen, Port `8000`
@@ -18,7 +18,7 @@ Dokploy klont das Repo und baut das Image direkt — kein `ghcr.io`-Image nötig
 
 ## Weg 2: Vorgebautes Image (ghcr.io)
 
-Voraussetzung: Image `ghcr.io/guidoesser/prozesswerk:latest` muss existieren.
+Voraussetzung: Image `ghcr.io/guidoesser/gutress:latest` muss existieren.
 Erzeugen via `./release.sh <version>` (lokal) — oder Push auf `production`/Tag, dann baut die CI das Image automatisch.
 
 Danach in Dokploy:

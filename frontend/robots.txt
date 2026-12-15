@@ -3,4 +3,4 @@
 User-agent: *
 Disallow: /api/
 
-Sitemap: https://prozesswerk.guido-esser.de/sitemap.xml
+Sitemap: https://gutress.de/sitemap.xml

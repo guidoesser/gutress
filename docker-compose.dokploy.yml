@@ -3,7 +3,7 @@
 # Env-Variablen (LLM_API_KEY etc.) in der Dokploy-UI unter "Environment" setzen.
 
 services:
-  prozesswerk:
+  gutress:
     build: .
     restart: unless-stopped
     environment:

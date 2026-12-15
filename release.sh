@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# release.sh — Production-Release für prozesswerk
+# release.sh — Production-Release für gutress
 # Nutzung:  ./release.sh <version>
 # Beispiel: ./release.sh 1.2.0
 #
@@ -68,7 +68,7 @@ info "Tests bestanden ✓ (oder keine Tests vorhanden)"
 echo ""
 echo -e "  ${YELLOW}▶${NC} Merge main → production"
 echo -e "  ${YELLOW}▶${NC} Tag: v$VERSION"
-echo -e "  ${YELLOW}▶${NC} Docker: ghcr.io/guidoesser/prozesswerk:$VERSION"
+echo -e "  ${YELLOW}▶${NC} Docker: ghcr.io/guidoesser/gutress:$VERSION"
 echo ""
 
 read -rp "Push auf production? (j/N): " confirm
@@ -98,7 +98,7 @@ git push origin "$TAG"
 info "Tag $TAG erstellt und gepusht"
 
 # ─── 5. Docker-Image bauen ─────────────────────────────────────────
-IMAGE="ghcr.io/guidoesser/prozesswerk"
+IMAGE="ghcr.io/guidoesser/gutress"
 info "Baue Docker-Image: $IMAGE:$VERSION"
 
 docker build -t "$IMAGE:$VERSION" -t "$IMAGE:latest" .

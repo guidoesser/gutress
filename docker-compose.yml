@@ -1,7 +1,7 @@
 services:
-  prozesswerk:
+  gutress:
     build: .
-    container_name: prozesswerk
+    container_name: gutress
     ports:
       - "8000:8000"
     env_file:

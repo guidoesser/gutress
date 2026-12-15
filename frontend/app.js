@@ -1,7 +1,7 @@
 /* Copyright (c) 2026 Guido Esser
  * Licensed under the MIT License — see LICENSE file for details. */
 /* ============================================================
-   Prozesswerk — App Logic
+   Gutress — App Logic
    ============================================================ */
 
 // ---- State ----

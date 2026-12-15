@@ -2,8 +2,8 @@
 # Nutzt das vorgebaute Image aus GitHub Container Registry (kein lokaler Build)
 
 services:
-  prozesswerk:
-    image: ghcr.io/guidoesser/prozesswerk:latest
+  gutress:
+    image: ghcr.io/guidoesser/gutress:latest
     restart: unless-stopped
     ports:
       - "8000"

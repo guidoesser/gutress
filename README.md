@@ -1,7 +1,9 @@
-# Prozesswerk
+# Gutress
 
-## Unterstützung bei der Projektweiterentwicklung gesucht! 
-Kontakt: prozesswerk at mailbox dot org
+> Gut. Prozess. Gutress.
+
+## Unterstützung bei der Projektweiterentwicklung gesucht!
+Kontakt: mail at guido-esser dot de
 
 **Textbasierte Geschäftsprozess-Modellierung – natürlichsprachlich → BPMN 2.0 Diagramm**
 
@@ -9,11 +11,11 @@ Gib einen Prozess in natürlicher Sprache ein (per Text oder Sprache), und die A
 
 🛡️ **Selfhosted = maximaler Datenschutz** — deine Prozessbeschreibungen verlassen deinen Server nie. 🔌 **Beliebige KI einbindbar** — OpenAI, DeepSeek, Anthropic, Ollama, lokale LLMs: jeder OpenAI-kompatible API-Endpunkt funktioniert.
 
-<img width="951" height="745" alt="prozesswerk1" src="https://github.com/user-attachments/assets/cecc2e29-6eb3-4566-bf58-45f2def12d52" />
+<img width="951" height="745" alt="gutress1" src="https://github.com/user-attachments/assets/cecc2e29-6eb3-4566-bf58-45f2def12d52" />
 
-<img width="924" height="671" alt="prozesswerk2" src="https://github.com/user-attachments/assets/cbd2d1c8-cd69-4ed1-a33d-ca1b6a1f33aa" />
+<img width="924" height="671" alt="gutress2" src="https://github.com/user-attachments/assets/cbd2d1c8-cd69-4ed1-a33d-ca1b6a1f33aa" />
 
-<img width="1204" height="749" alt="prozesswerk3" src="https://github.com/user-attachments/assets/13b261ae-a4aa-4ad4-b364-2cc26d2ab73d" />
+<img width="1204" height="749" alt="gutress3" src="https://github.com/user-attachments/assets/13b261ae-a4aa-4ad4-b364-2cc26d2ab73d" />
 ---
 
 ## Features
@@ -44,8 +46,8 @@ Gib einen Prozess in natürlicher Sprache ein (per Text oder Sprache), und die A
 
 ```bash
 # Repository klonen
-git clone https://github.com/guidoesser/prozesswerk.git
-cd prozesswerk
+git clone https://github.com/guidoesser/gutress.git
+cd gutress
 
 # API-Key konfigurieren
 cp .env.example .env

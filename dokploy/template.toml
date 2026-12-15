@@ -6,7 +6,7 @@ main_domain = "${domain}"
 llm_api_key   = "${password}"
 
 [[config.domains]]
-serviceName = "prozesswerk"
+serviceName = "gutress"
 port        = 8000
 host        = "${main_domain}"
 
