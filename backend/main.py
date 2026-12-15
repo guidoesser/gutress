@@ -200,7 +200,7 @@ def render_impressum_link(html: str) -> str:
     IMPRESSUM_URL=off            -> kein Impressum-Link
     IMPRESSUM_URL=https://...    -> eigene URL
     """
-    url = os.environ.get("IMPRESSUM_URL", "https://prozessberatung.guido-esser.de/impressum").strip()
+    url = os.environ.get("IMPRESSUM_URL", "https://prozessberatung.gutress.de/impressum").strip()
     if not url or url.lower() == "off":
         link = ""
     else:
